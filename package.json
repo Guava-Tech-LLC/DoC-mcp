@@ -1,0 +1,48 @@
+{
+  "name": "@guava-tech/doc-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Doctor of Credit — search, browse, and read bank bonus and credit card posts",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "doc-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skill"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "doctor-of-credit",
+    "bank-bonus",
+    "credit-card",
+    "personal-finance"
+  ],
+  "license": "MIT",
+  "author": "Guava Tech LLC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Guava-Tech-LLC/DoC-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Guava-Tech-LLC/DoC-mcp/issues"
+  },
+  "homepage": "https://github.com/Guava-Tech-LLC/DoC-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
