@@ -28,7 +28,7 @@
   "author": "Guava Tech LLC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Guava-Tech-LLC/DoC-mcp.git"
+    "url": "git+https://github.com/Guava-Tech-LLC/DoC-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/Guava-Tech-LLC/DoC-mcp/issues"
