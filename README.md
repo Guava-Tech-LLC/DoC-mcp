@@ -10,21 +10,19 @@ MCP (Model Context Protocol) server for [Doctor of Credit](https://www.doctorofc
 - **Hot posts** — discover trending discussions
 - **WordPress REST API** backend — no scraping needed, clean structured data
 
-## Installation
+## Quick Start
+
+### OpenClaw / ClawHub
 
 ```bash
-npm install -g @guava-tech/doc-mcp
-```
+# Install from ClawHub
+npx clawhub install doc-mcp
 
-Or run directly:
-
-```bash
+# Or run directly
 npx @guava-tech/doc-mcp
 ```
 
-## MCP Client Configuration
-
-Add to your MCP client's configuration:
+### Other MCP Clients (Claude Desktop, Cursor, etc.)
 
 ```json
 {
@@ -37,7 +35,11 @@ Add to your MCP client's configuration:
 }
 ```
 
-See [skill/SKILL.md](skill/SKILL.md) for detailed configuration and usage examples.
+### Global Install
+
+```bash
+npm install -g @guava-tech/doc-mcp
+```
 
 ## Tools
 
